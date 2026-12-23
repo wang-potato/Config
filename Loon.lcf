@@ -150,8 +150,7 @@ https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx, policy=兜底后备策略, enabled=true
 https://raw.githubusercontent.com/chmg2025/script/refs/heads/main/mdsp.js, enabled=true
 https://raw.githubusercontent.com/Yu9191/Rewrite/refs/heads/main/insav.tv.lpx, tag=insav, enabled=true
-http://script.hub/file/_start_/https://raw.githubusercontent.com/Yu9191/Rewrite/refs/heads/main/haijiao.js/_end_/haijiao.plugin?type=qx-rewrite&target=loon-plugin&del=true&jqEnabled=true, tag=海角解锁, enabled=true
-http://script.hub/file/_start_/https://raw.githubusercontent.com/Yu9191/Rewrite/refs/heads/main/txxxxx.js/_end_/txxxxx.plugin?type=qx-rewrite&target=loon-plugin&del=true&jqEnabled=true, tag=糖心解锁, enabled=true
+https://txscript.pages.dev/tx/tx.lpx, tag=糖心解锁, enabled=true
 https://raw.githubusercontent.com/AlbertMusk/Configs/refs/heads/main/loon/plugins/telegram-interrupt/plugin/telegram-interrupt.plugin, enabled=true
 https://kelee.one/Tool/Loon/Lpx/AppleWeatherEnhancer.lpx, tag=Apple天气增强, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Google.lpx, tag=Google重定向, enabled=true
